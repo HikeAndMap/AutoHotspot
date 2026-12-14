@@ -104,11 +104,11 @@ When you **disable** it in the dialog, the sign-in entry is removed and the runn
 
 - Windows 10 version 2004 (build 19041) or later, or Windows 11
 - A Wi-Fi adapter that supports Mobile hotspot
-- [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0), unless you publish self-contained
+- [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0), unless you publish self-contained
 
 ## Building
 
-Open `AutoHotspot.sln` in Visual Studio 2022 (17.8 or later), or run:
+Open `AutoHotspot.sln` in Visual Studio 2026, or run (with the .NET 10 SDK or later):
 
 ```bash
 dotnet build AutoHotspot.sln -c Release
@@ -126,7 +126,7 @@ The pure subnet-overlap and range-picking logic has tests in `AutoHotspot.Tests`
 dotnet run --project AutoHotspot.Tests
 ```
 
-The project uses no NuGet packages. The Windows Runtime APIs come from the `net8.0-windows10.0.19041.0` target framework.
+The project uses no NuGet packages. The Windows Runtime APIs come from the `net10.0-windows10.0.19041.0` target framework.
 
 ## License
 

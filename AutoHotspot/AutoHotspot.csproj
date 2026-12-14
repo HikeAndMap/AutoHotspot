@@ -5,7 +5,7 @@
     <!-- The 10.0.19041.0 suffix gives direct access to the Windows Runtime APIs used for
          the Wi-Fi radio (Windows.Devices.Radios) and Mobile hotspot
          (Windows.Networking.NetworkOperators) without any NuGet package. -->
-    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
     <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
     <UseWindowsForms>true</UseWindowsForms>
     <Nullable>enable</Nullable>

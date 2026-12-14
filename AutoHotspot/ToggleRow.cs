@@ -17,15 +17,19 @@ internal sealed class ToggleRow : Control
     private bool hovering;
 
     [Category("Appearance")]
+    [DefaultValue("Enabled")]
     public string OnTitle { get; set; } = "Enabled";
 
     [Category("Appearance")]
+    [DefaultValue("")]
     public string OnSubtitle { get; set; } = "";
 
     [Category("Appearance")]
+    [DefaultValue("Disabled")]
     public string OffTitle { get; set; } = "Disabled";
 
     [Category("Appearance")]
+    [DefaultValue("")]
     public string OffSubtitle { get; set; } = "";
 
     [Category("Behavior")]
