@@ -117,7 +117,7 @@ dotnet build AutoHotspot.sln -c Release
 To publish a single exe that doesn't need .NET installed:
 
 ```bash
-dotnet publish AutoHotspot/AutoHotspot.csproj -c Release -r win-x64 --self-contained -p:PublishSingleFile=true
+dotnet publish AutoHotspot/AutoHotspot.csproj -c Release -r win-x64 --self-contained -p:PublishSingleFile=true -p:EnableCompressionInSingleFile=true
 ```
 
 The pure subnet-overlap and range-picking logic has tests in `AutoHotspot.Tests`, a plain console runner (no test framework, since the project uses no NuGet packages). They don't touch the registry, adapters or services:
